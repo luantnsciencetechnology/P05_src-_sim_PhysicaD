@@ -1,0 +1,21 @@
+[time] 0.0s
+saved figures/F1_schematic.eps
+e01 2s
+[time] 0.9s
+saved figures/F2_p05_oracle_vs_feasible.eps
+{'oracle': array([5.38286e+01, 1.00000e-04, 2.00000e-04, 1.00000e-04, 1.00000e-04,
+       1.30000e-03, 5.00000e-04, 7.00000e-04]), 'feasible': array([8.5261852e+03, 9.2750000e-01, 9.7960000e-01, 9.9080000e-01,
+       9.8690000e-01, 1.3467000e+00, 8.7920000e-01, 1.1398000e+00])} {'oracle': 0, 'feasible': 0}
+e02 4s
+[time] 0.6s
+saved figures/F3_taylor_remainders_bias.eps
+{'test (beta=.5, sig=1)': (np.float64(2.963983780285655), np.float64(1.005617430770041)), 'P05': (np.float64(3.049712118164172), np.float64(1.1159623370413263))} bias slope 1.0006369503877584 [1.00121409 1.00059139 1.00018072 0.99983537 0.99938397]
+e03 4s
+[time] 1.4s
+saved figures/F4_pdf_vs_acf_psd.eps
+L1 PDF distances [0.07698905479106079, 0.11668888049792318] floor 0.0771140857362197 rms ACF distances [0.01664693473030021, 0.04059787893821287] floor 0.021739422117596566
+e04 4s
+[time] 9.6s
+saved figures/F5_profiles_tau1_tau2.eps
+1.0150399999999997 0.40495999999999993 (0.8999999999999997, 1.1399999999999995)
+e05 13s

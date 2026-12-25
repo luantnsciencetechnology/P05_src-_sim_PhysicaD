@@ -1,0 +1,88 @@
+[e12_turning_mc] T=1000: right mode 18/24, wall 5s
+[e12_turning_mc] T=2500: right mode 24/24, wall 15s
+[e12_turning_mc] T=5000: right mode 24/24, wall 31s
+T=1000 [in_mode] right_mode=18/24
+par       truth      bias       sd       CR  sd/CR   cov
+beta      0.100   -0.0076   0.0558   0.0478   1.17  0.89
+k1        1.300   -0.0137   0.0449   0.0449   1.00  0.94
+c1        0.300   -0.0095   0.0338   0.0365   0.93  0.94
+c2       -0.200   -0.0239   0.0529   0.0612   0.86  0.94
+tau1      2.500   -0.0036   0.1079   0.1219   0.88  1.00
+tau2      0.400    0.0077   0.0690      nan    nan   nan
+T=2500 [in_mode] right_mode=24/24
+par       truth      bias       sd       CR  sd/CR   cov
+beta      0.100    0.0109   0.0355   0.0302   1.18  0.83
+k1        1.300   -0.0060   0.0272   0.0284   0.96  1.00
+c1        0.300    0.0045   0.0246   0.0231   1.07  0.96
+c2       -0.200    0.0013   0.0441   0.0387   1.14  0.83
+tau1      2.500   -0.0051   0.0887   0.0771   1.15  0.83
+tau2      0.400    0.0008   0.0331      nan    nan   nan
+T=5000 [in_mode] right_mode=24/24
+par       truth      bias       sd       CR  sd/CR   cov
+beta      0.100    0.0106   0.0204   0.0214   0.96  0.96
+k1        1.300   -0.0038   0.0169   0.0201   0.84  1.00
+c1        0.300    0.0024   0.0176   0.0163   1.08  1.00
+c2       -0.200   -0.0039   0.0251   0.0274   0.92  0.96
+tau1      2.500   -0.0076   0.0532   0.0545   0.98  0.92
+tau2      0.400   -0.0047   0.0242      nan    nan   nan
+{
+ "M1_P05_feasible": {
+  "median_abs_err_tau1": NaN,
+  "rmse_tau1": NaN,
+  "failures": 24,
+  "frac_within_0p3": 0.0
+ },
+ "M4_ACF": {
+  "median_abs_err_tau1": 2.2199999999999998,
+  "rmse_tau1": 2.217742846529627,
+  "failures": 0,
+  "frac_within_0p3": 0.0
+ },
+ "M5_delaySINDy": {
+  "median_abs_err_tau1": 0.1500000000000008,
+  "rmse_tau1": 0.2046338192968109,
+  "failures": 0,
+  "frac_within_0p3": 0.875
+ },
+ "M6_linear_pseudoLik": {
+  "median_abs_err_tau1": 0.020000000000000462,
+  "rmse_tau1": 0.07023769168568489,
+  "failures": 0,
+  "frac_within_0p3": 1.0
+ },
+ "M7_PSD_cepstrum": {
+  "median_abs_err_tau1": 2.3,
+  "rmse_tau1": 2.3,
+  "failures": 0,
+  "frac_within_0p3": 0.0
+ },
+ "DESPR": {
+  "median_abs_err_tau1": 0.04336000000000029,
+  "rmse_tau1": 0.06948060256887051,
+  "failures": 0,
+  "frac_within_0p3": 1.0
+ }
+}
+{
+ "M2_KM_delayfree": {
+  "median_rel_err_beta": 1.511117601920207,
+  "median_rel_err_k1": 0.2296150838904582
+ },
+ "M3_Langevin": {
+  "median_rel_err_beta": 1.5029565501832165,
+  "median_rel_err_k1": 0.22907222224804424
+ },
+ "M5_delaySINDy": {
+  "median_rel_err_beta": 1.3087876143896624,
+  "median_rel_err_k1": 0.06856659686669453
+ },
+ "M6_linear_pseudoLik": {
+  "median_rel_err_beta": 0.19786035997894386,
+  "median_rel_err_k1": 0.011235896406089992
+ },
+ "DESPR": {
+  "median_rel_err_beta": 0.1913317709565912,
+  "median_rel_err_k1": 0.014895484981663102
+ }
+}
+saved figures/F9b_turning_mc.eps

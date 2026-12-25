@@ -1,0 +1,2 @@
+# optional only; the default accelerator is the C kernel compiled with gcc (sdde/_build.py)
+numba

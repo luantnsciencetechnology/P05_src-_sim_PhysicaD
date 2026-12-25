@@ -1,0 +1,2 @@
+[e11_A1pp_dt002] T=2000: right mode 23/24, wall 340s
+[e11_A1pp_dt002] T=5000: right mode 24/24, wall 1025s

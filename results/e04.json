@@ -1,0 +1,20 @@
+{
+ "taus": [
+  0.25,
+  0.5,
+  1.0
+ ],
+ "L1_pdf_distance_vs_first": [
+  0.07698905479106079,
+  0.11668888049792318
+ ],
+ "rms_acf_distance_vs_first": [
+  0.01664693473030021,
+  0.04059787893821287
+ ],
+ "mc_floor_L1_pdf": 0.0771140857362197,
+ "mc_floor_rms_acf": 0.021739422117596566,
+ "T": 4000.0,
+ "note": "distances relative to tau1=0.25 (tau2=0.4 tau1); floor = same tau1 with a different seed",
+ "quick": false
+}

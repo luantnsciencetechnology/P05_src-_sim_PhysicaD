@@ -1,0 +1,83 @@
+250 rmse tau1 0.35674238817387544 CR 0.2284506378226977 rmse tau2 0.19880097545032321
+500 rmse tau1 0.26712155016022204 CR 0.16153899517082151 rmse tau2 0.16248629825311425
+1000 rmse tau1 0.10981568266873364 CR 0.11422531891134885 rmse tau2 0.12514475458444113
+2000 rmse tau1 0.07485353378431776 CR 0.08076949758541076 rmse tau2 0.013439619042219924
+4000 rmse tau1 0.05870622181677171 CR 0.057112659455674425 rmse tau2 0.006034779200600484
+[time] 722.9s
+Traceback (most recent call last):
+  File "experiments/e06_error_vs_T.py", line 50, in <module>
+    a = parser(__doc__).parse_args(); main(a.quick, a.seed)
+                                      ~~~~^^^^^^^^^^^^^^^^^
+  File "experiments/e06_error_vs_T.py", line 43, in main
+    save(fig, "F6_error_vs_T")
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments/common.py", line 46, in save
+    fig.savefig(path[:-4] + "-eps-converted-to.pdf", format="pdf", bbox_inches="tight")   # matplotlib-rendered stand-in for epstopdf
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/figure.py", line 3515, in savefig
+    self.canvas.print_figure(fname, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/backend_bases.py", line 2289, in print_figure
+    result = print_method(
+        filename,
+    ...<3 lines>...
+        bbox_inches_restore=_bbox_inches_restore,
+        **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/backend_bases.py", line 2146, in <lambda>
+    print_method = functools.wraps(meth)(lambda *args, **kwargs: meth(
+                                                                 ~~~~^
+        *args, **{k: v for k, v in kwargs.items() if k not in skip}))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/backends/backend_pdf.py", line 2721, in print_pdf
+    self.figure.draw(renderer)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/artist.py", line 94, in draw_wrapper
+    result = draw(artist, renderer, *args, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/figure.py", line 3282, in draw
+    mimage._draw_list_compositing_images(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        renderer, self, artists, self.suppressComposite)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/image.py", line 133, in _draw_list_compositing_images
+    a.draw(renderer)
+    ~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/axes/_base.py", line 3372, in draw
+    mimage._draw_list_compositing_images(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        renderer, self, artists, self.get_figure(root=True).suppressComposite)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/image.py", line 133, in _draw_list_compositing_images
+    a.draw(renderer)
+    ~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/axis.py", line 1481, in draw
+    tick.draw(renderer)
+    ~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/axis.py", line 294, in draw
+    artist.draw(renderer)
+    ~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/artist.py", line 71, in draw_wrapper
+    return draw(artist, renderer)
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/text.py", line 914, in draw
+    textrenderer.draw_text(gc, x, y, clean_line,
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+                           self._fontproperties, angle,
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                           ismath=ismath, mtext=mtext)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/backends/backend_pdf.py", line 2283, in draw_text
+    return self.draw_mathtext(gc, x, y, s, prop, angle)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/backends/backend_pdf.py", line 2171, in draw_mathtext
+    self.file.output(self._encode_glyphs([subset_charcode], fonttype),
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/matplotlib/backends/backend_pdf.py", line 2269, in _encode_glyphs
+    return bytes(subset)
+ValueError: bytes must be in range(0, 256)

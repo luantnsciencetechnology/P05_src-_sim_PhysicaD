@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+sdde/_build/
+.pytest_cache/
